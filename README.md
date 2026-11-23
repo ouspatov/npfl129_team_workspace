@@ -25,5 +25,4 @@ pip install -r requirements.txt
 ```
 # e45adcd4-55ef-41de-ac3f-e2cd9863b321
 # b5121daf-294b-4cbe-9d6c-23ba00ffecf8
-# 5093cecc-9fde-456e-8f0b-cb1bcf9fa6b2
 ```
